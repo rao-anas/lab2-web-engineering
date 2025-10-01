@@ -1,10 +1,14 @@
 # Web Engineering Lab 2 - CSS & Responsive Design
 
-**Course:** SEL-310 Web Engineering  
-**Semester:** VI  
-**Institution:** Bahria University  
-**Student:** [Your Name]  
-**Student ID:** [Your Student ID]
+- **Name**: [RAO ANAS]
+- **Student ID**: [02-13431-065]
+- **Course**: SEL-310 Web Engineering
+- **Semester**: VI
+- **Institution**: Bahria University
+- **Lab**: Lab 2 - CSS & Responsive Design
+- **Submission Date**: [1ST OCT 2025]
+
+*This project was created as part of the Web Engineering course curriculum. All code is original work demonstrating understanding of responsive design, semantic HTML, CSS Grid, Flexbox, and clean coding practices.*
 
 ## Project Overview
 
@@ -216,9 +220,7 @@ If I had more time, I'd love to add:
 
 ## Submission Details
 
-- **GitHub Repository**: [Your GitHub repo URL]
-- **Live Demo**: [GitHub Pages URL]
-- **Screenshots**: [Attached as required]
+- **GitHub Repository**: [GitHub repo URL](https://github.com/rao-anas/lab2-web-engineering/)
 
 ---
 
