@@ -233,3 +233,4 @@ If I had more time, I'd love to add:
 
 *This project was created as part of the Web Engineering course curriculum. All code is original work demonstrating understanding of responsive design, semantic HTML, CSS Grid, Flexbox, and clean coding practices.*
 # lab2-web-engineering
+# lab2-web-engineering
